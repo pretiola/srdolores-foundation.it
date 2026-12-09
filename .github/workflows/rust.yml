@@ -39,6 +39,7 @@ jobs:
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
       - name: Scale across regions
-        run: flyctl scale count 2 --region yyz,ams --max-per-region 1 --yes
+        # Count is per region: one in Toronto and one in Amsterdam (two total).
+        run: flyctl scale count 1 --region yyz,ams --max-per-region 1 --yes
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
