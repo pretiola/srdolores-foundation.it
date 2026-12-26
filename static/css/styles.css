@@ -165,48 +165,6 @@ nav a:focus-visible, nav summary:focus-visible { outline-color: gold; outline-of
             box-shadow: 0 2px 8px rgba(22, 101, 52, 0.2);
         }
 
-.keeta-donate-button {
-  /* Layout & Alignment */
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-
-  /* Matches the Dark Green Button Style */
-  background-color: #166534; /* Darker Green */
-  color: #ffffff; /* White text */
-
-  /* Typography */
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  text-decoration: none;
-
-  /* Rectangular Shape with slight modern rounding */
-  padding: 14px 28px;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-
-  /* Smooth Hover Effects */
-  box-shadow: 0 4px 6px rgba(22, 101, 52, 0.2);
-  transition: all 0.2s ease-in-out;
-}
-
-.keeta-donate-button:hover {
-  background-color: #14532d; /* Even darker green */
-  color: #ffffff;
-  box-shadow: 0 6px 12px rgba(22, 101, 52, 0.3);
-  transform: translateY(-1px);
-}
-
-.keeta-logo {
-  /* Scales the cheetah logo perfectly to match the text */
-  height: 24px;
-  width: auto;
-  display: block;
-}
 .payment-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .payment-option { border: 1px solid #d3ddd0; border-radius: .75rem; min-width: 0; background: #fafcf8; }
 .payment-option summary { display: grid; grid-template-columns: 3rem minmax(0, 1fr) 1rem; align-items: center; gap: .5rem; padding: 1rem; min-height: 112px; cursor: pointer; list-style: none; color: #14532d; }
