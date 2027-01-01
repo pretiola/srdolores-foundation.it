@@ -139,8 +139,12 @@ async fn donation_instructions_do_not_require_javascript() {
     let address = spawn_app();
     let body = reqwest::get(format!("{}/get_involved.html", address))
         .await.unwrap().text().await.unwrap();
-    for instruction in ["60 families", "300 piglets", "IT41T3608105138265553265858",
-        "BPPIITRRXXX", "0x344d169735f17D25E0d3AE8aa00b47F88D613017",
+    let bank = body.split_once("id=\"pay-bank\"").unwrap().1.split_once("</details>").unwrap().0;
+    for field in ["KASIBANTE EMMANUEL", "Collegio Sant'Anselmo", "Piazza dei Cavalieri di Malta 5",
+        "00153 Roma", "ITALY", "IT51U0760105138265553265858", "PPAYITR1XXX"] {
+        assert!(bank.contains(field), "Missing bank transfer detail: {}", field);
+    }
+    for instruction in ["60 families", "300 piglets", "0x344d169735f17D25E0d3AE8aa00b47F88D613017",
         "Ethereum Mainnet", "vitalimmanuel@gmail.com", "View EURC transfers on the public ledger"] {
         assert!(body.contains(instruction), "Missing non-JavaScript instruction: {}", instruction);
     }

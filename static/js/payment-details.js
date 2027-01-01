@@ -2,9 +2,9 @@
 (function (root) {
   'use strict';
   var details = {
-    beneficiary: 'Kasibante Emmanuel',
-    iban: 'IT41T3608105138265553265858',
-    bic: 'BPPIITRRXXX',
+    beneficiary: 'KASIBANTE EMMANUEL',
+    iban: 'IT51U0760105138265553265858',
+    bic: 'PPAYITR1XXX',
     remittance: 'Sr. Dolores Foundation',
     ethereumAddress: '0x344d169735f17D25E0d3AE8aa00b47F88D613017'
   };

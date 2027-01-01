@@ -178,6 +178,12 @@ nav a:focus-visible, nav summary:focus-visible { outline-color: gold; outline-of
 .payment-content { max-width: 600px; margin: auto; padding: 0 1.25rem 1.25rem; overflow-wrap: anywhere; }
 .payment-content .bank-transfer-card { padding: 1rem; }
 @media (max-width: 639px) { .payment-options { grid-template-columns: 1fr; } }
+@media (max-width: 479px) {
+  #pay-bank .payment-content { padding-inline: .5rem; }
+  #pay-bank .bank-transfer-card { padding: 0; border: 0; box-shadow: none; }
+  #pay-bank .bank-details-box { padding-inline: .5rem; }
+  #pay-bank .bank-details-box p > strong { margin-left: auto; }
+}
 
 .payment-indicator::after { content: "+"; }
 

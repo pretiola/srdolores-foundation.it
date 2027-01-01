@@ -9,7 +9,7 @@
   <meta property="og:description" content="Discover how you can get involved and support the Piglet Project by donating, buying school supplies, or funding Piglets for poverty relief.">
   <meta property="og:type" content="website">
   <title>Get Involved | Piglet Project - Sr. Dolores Foundation</title>
-  <link href="/css/tailwind.css?v=20261015-budget2" rel="stylesheet">
+  <link href="/css/tailwind.css?v=20270101-bank" rel="stylesheet">
   <link rel="icon" href="/favicon.ico?v=20260922" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20260922">
   <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=20260922">
@@ -54,15 +54,23 @@
 
             <!-- Payment Details metadata -->
             <div class="bank-details-box text-base">
-              <p><span>Beneficiary:</span> <strong>Kasibante Emmanuel</strong></p>
-              <p><span>IBAN:</span> <strong>IT41T3608105138265553265858</strong></p>
-              <p><span>BIC:</span> <strong>BPPIITRRXXX</strong></p>
+              <p>
+                <span>Beneficiary:</span>
+                <span class="ml-auto text-right">
+                  <strong>KASIBANTE EMMANUEL</strong><br>
+                  Collegio Sant'Anselmo<br>
+                  Piazza dei Cavalieri di Malta 5<br>
+                  00153 Roma, ITALY
+                </span>
+              </p>
+              <p><span>IBAN:</span> <strong>IT51U0760105138265553265858</strong></p>
+              <p><span>BIC/SWIFT:</span> <strong>PPAYITR1XXX</strong></p>
               <p><span>Remittance:</span> <strong>Sr. Dolores Foundation</strong></p>
               <p><span>Amount:</span> <strong id="amount-label">Custom / Enter in App</strong></p>
             </div>
             <p class="mt-4">Text only QR codes:
-              <a class="text-green-800 underline" href="/static/qr/bank-custom.txt">custom amount</a> or
-              <a class="text-green-800 underline" href="/static/qr/bank-40.txt">EUR 40</a>.</p>
+              <a class="text-green-800 underline" href="/static/qr/bank-custom.txt?v=20270101">custom amount</a> or
+              <a class="text-green-800 underline" href="/static/qr/bank-40.txt?v=20270101">EUR 40</a>.</p>
           </div>
         </div>
         </details>
@@ -182,7 +190,7 @@
 
 
 
-    <script src="/static/js/payment-details.js" defer></script>
+    <script src="/static/js/payment-details.js?v=20270101" defer></script>
     <script src="/static/js/qrcode.min.js" defer></script>
     <script src="/static/js/donations.js?v=20261015-spacing" defer></script>
   </main>
